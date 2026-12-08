@@ -343,6 +343,9 @@ index.html
 ```
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/32fba077-33c7-4352-ae3c-86f22c56b21a" />
+![Uploading Screenshot (41).png…]()
+
 
 
 ## RESULT:
