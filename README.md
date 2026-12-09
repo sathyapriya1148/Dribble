@@ -142,7 +142,7 @@ index.html
         </h2>
 
         <h5>
-            STUDENT NAME - ROLL NO.
+            STUDENT NAME: SATHYA PRIYA.S (ROLL NO.26018605)
         </h5>
 
         <p class="mb-0">
@@ -343,9 +343,8 @@ index.html
 ```
 
 ## OUTPUT:
-<img width="1920" height="1080" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/32fba077-33c7-4352-ae3c-86f22c56b21a" />
-
-<img width="1920" height="1080" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/a84e9cb1-e879-4e79-90b5-5e6f29602be2" />
+<img width="2096" height="1184" alt="image" src="https://github.com/user-attachments/assets/c6bb71ac-5111-4f0f-b66c-9f5af78a829e" />
+<img width="1920" height="1080" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/a469a334-8dba-45f9-a9fe-bd308e24ec77" />
 
 
 
